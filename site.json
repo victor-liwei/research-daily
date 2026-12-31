@@ -22,8 +22,8 @@
   "stocks-2026-10-09-pdf.html": "776d0f00c7c27574b6e9f8985d34de738fed08546f62c00284ea5a8e1431d7b3",
   "stocks-2026-10-09-email.html": "326fae291a3d8cf0f6c818225288c3c0da63743d1562c1b1715940a057d11c84",
   "stocks-2026-10-09-summary.bin": "fe0ce0cc9532dc60f540c137b8253947baecbf0b53509d2c996797c1556787d9",
-  "perf-dashboard.html": "dfeb797515848d9852fe0089afc79ad933ffcc21dec0904b67487b033fbbfa96",
-  "perf-summary.bin": "43be2fbe83408e60fb0851929424d2152b0705d71761a47adfa3b32d44a79d7d",
+  "perf-dashboard.html": "bdf1502d33c1e2797dd94cbc9f11f87febb73b3fab5ff160369fce8fc3925d53",
+  "perf-summary.bin": "1b20aee4b034c99111233872314f3f6b1bc0ec96402e65ebaa5a0ff9516b859b",
   "hill-2026-10-10-dashboard.html": "6c8d6028c9216aafd813f02af45bf8998625f3f321da5f9925331a0e948318d7",
   "hill-2026-10-10-pdf.html": "4cf69adfdac515e070a0dd7f85d2ea0b8fad1674b4e6a062afdef24feee4fd7a",
   "hill-2026-10-10-email.html": "cefb4c011a77c4b81356be50343820fbdf9ac41ecd53e56a2e9f022bde613227",
@@ -939,7 +939,11 @@
   "stocks-2026-12-31-dashboard.html": "e1d205b4bedcd9fa9aeab96ab70bd85dbac9d3a1bfa7e64bef76acbfd6b8f9b9",
   "stocks-2026-12-31-pdf.html": "72ff1a1c5207873ff5faa8ad2b0348123c19d4946e8d711eb523ff8620dae019",
   "stocks-2026-12-31-email.html": "49ccaa0616570a45c046a0cb3365e91b6859df781fb6393b563fcf18ca0ca6d4",
-  "stocks-2026-12-31-summary.bin": "7da45bac3c06b3a7a8e23a4e1b06aed2601a4faf62d0ec7d7d5fd2e23bf12b6e"
+  "stocks-2026-12-31-summary.bin": "7da45bac3c06b3a7a8e23a4e1b06aed2601a4faf62d0ec7d7d5fd2e23bf12b6e",
+  "gb-2026-12-31-dashboard.html": "9c5d715dfbbe3f7d2c07fafbeb53dc6a59634b638451b631f38851ac97aaf799",
+  "gb-2026-12-31-pdf.html": "e9223d207de206f22bd140fa6c086ce855dfabfc42f580a3b374480b60ed41e2",
+  "gb-2026-12-31-email.html": "2634e7dac4709236eef146a7139a52756dfb984a713b3465b8f7e75ebaa4351f",
+  "gb-2026-12-31-summary.bin": "018a05abbeeeef548d7775975f7fa9afb8a5d82b106aacd3874abfcc9feaaf25"
  },
  "key_check": "576b2c5e161fe2c1"
 }
